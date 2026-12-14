@@ -104,6 +104,7 @@ namespace CardMaker.Card.Export.Pdf
 #if !MONO_BUILD
             Bitmap zBuffer = null;
 #endif
+            var zCutLinePen = new XPen(XColor.FromArgb(CardMakerSettings.GetPrintCutLinesColor()));
 
             var progressLayoutIdx = ProgressReporter.GetProgressIndex(ProgressName.LAYOUT);
             var progressCardIdx = ProgressReporter.GetProgressIndex(ProgressName.CARD);
@@ -228,6 +229,9 @@ namespace CardMaker.Card.Export.Pdf
 
                         m_zPageGfx.DrawImage(xImage, m_zExportData.DrawX, m_zExportData.DrawY);
 
+                        // export cutlines (will not apply unless enabled)
+                        ExportLayoutCutLines(zCutLinePen);
+
                         // any next row movement is dealt with independent of this call
                         zRowExporter.MoveXToNextColumnPosition();
 
@@ -264,6 +268,46 @@ namespace CardMaker.Card.Export.Pdf
             }
 
             ProgressReporter.Shutdown();
+        }
+
+        private void ExportLayoutCutLines(XPen zCutLinePen)
+        {
+            if (!CardMakerSettings.PrintPageCutLines || m_zExportData.PageMarginX <= 0 || m_zExportData.PageMarginY <= 0)
+            {
+                return;
+            }
+
+            // left cutlines
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                0, m_zExportData.DrawY, 
+                m_zExportData.PageMarginX, m_zExportData.DrawY);
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                0, m_zExportData.DrawY + m_zExportData.LayoutPointHeight,
+                m_zExportData.PageMarginX, m_zExportData.DrawY + m_zExportData.LayoutPointHeight);
+
+            // top cutlines
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                m_zExportData.DrawX, 0, 
+                m_zExportData.DrawX, m_zExportData.PageMarginY);
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                m_zExportData.DrawX + m_zExportData.LayoutPointWidth, 0, 
+                m_zExportData.DrawX + m_zExportData.LayoutPointWidth, m_zExportData.PageMarginY);
+
+            // right cutlines
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                m_zExportData.PageMarginEndX, m_zExportData.DrawY, 
+                m_zExportData.PageMarginEndX + m_zExportData.PageMarginX, m_zExportData.DrawY);
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                m_zExportData.PageMarginEndX, m_zExportData.DrawY + m_zExportData.LayoutPointHeight, 
+                m_zExportData.PageMarginEndX + m_zExportData.PageMarginX, m_zExportData.DrawY + m_zExportData.LayoutPointHeight);
+
+            // bottom cutlines
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                m_zExportData.DrawX, m_zExportData.PageMarginEndY + m_zExportData.PageMarginY, 
+                m_zExportData.DrawX, m_zExportData.PageMarginEndY);
+            m_zPageGfx.DrawLine(zCutLinePen, 
+                m_zExportData.DrawX + m_zExportData.LayoutPointWidth, m_zExportData.PageMarginEndY + m_zExportData.PageMarginY, 
+                m_zExportData.DrawX + m_zExportData.LayoutPointWidth, m_zExportData.PageMarginEndY);
         }
 
         /// <summary>

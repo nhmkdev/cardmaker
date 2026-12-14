@@ -415,6 +415,8 @@ namespace CardMaker.Forms
             zQuery.AddCheckBox("Auto-Center Layouts on Page", CardMakerSettings.PrintAutoHorizontalCenter, IniSettings.PrintAutoCenterLayout);
             zQuery.AddCheckBox("Print Layouts On New Page", CardMakerSettings.PrintLayoutsOnNewPage, IniSettings.PrintLayoutsOnNewPage);
             zQuery.AddCheckBox("Print Page Background", CardMakerSettings.PrintPageBackground, IniSettings.PrintPageBackground);
+            zQuery.AddCheckBox("Print Page Cut Lines", CardMakerSettings.PrintPageCutLines, IniSettings.PrintPageCutLines);
+            zQuery.AddColorSelect("Print Page Cut Lines Color", CardMakerSettings.PrintPageCutLinesColor, IniSettings.PrintPageCutLinesColor, CardMakerSettings.IniManager);
 
             zQuery.AddTab("AutoSave");
             zQuery.AddCheckBox("Enable AutoSave", CardMakerSettings.AutoSaveEnabled, IniSettings.AutoSaveEnabled);
@@ -438,6 +440,8 @@ namespace CardMaker.Forms
                 CardMakerSettings.PrintAutoHorizontalCenter = zQuery.GetBool(IniSettings.PrintAutoCenterLayout);
                 CardMakerSettings.PrintLayoutsOnNewPage = zQuery.GetBool(IniSettings.PrintLayoutsOnNewPage);
                 CardMakerSettings.PrintPageBackground = zQuery.GetBool(IniSettings.PrintPageBackground);
+                CardMakerSettings.PrintPageCutLines = zQuery.GetBool(IniSettings.PrintPageCutLines);
+                CardMakerSettings.PrintPageCutLinesColor = zQuery.GetString(IniSettings.PrintPageCutLinesColor);
 #if !MONO_BUILD
                 CardMakerSettings.ExportWebPLossless = zQuery.GetBool(IniSettings.ExportWebPLossless);
                 CardMakerSettings.ExportWebPQuality = (int)zQuery.GetDecimal(IniSettings.ExportWebPQuality);

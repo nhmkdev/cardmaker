@@ -110,6 +110,8 @@ namespace CardMaker.Data
         PixelOffsetModeHighQuality,
         PrintLayoutsOnNewPage,
         PrintPageBackground,
+        PrintPageCutLines,
+        PrintPageCutLinesColor,
         EnableGoogleCache,
         DefaultTranslator,
         ExportSkipStitchIndex,

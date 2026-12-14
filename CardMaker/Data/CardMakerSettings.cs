@@ -23,6 +23,7 @@
 ////////////////////////////////////////////////////////////////////////////////
 
 using System;
+using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Globalization;
 using CardMaker.Events.Managers;
@@ -143,6 +144,18 @@ namespace CardMaker.Data
         {
             get { return s_zIniManager.GetValue(IniSettings.PrintPageBackground, bool.TrueString).Equals(bool.TrueString); }
             set { s_zIniManager.SetValue(IniSettings.PrintPageBackground, value.ToString()); }
+        }
+
+        public static bool PrintPageCutLines
+        {
+            get { return s_zIniManager.GetValue(IniSettings.PrintPageCutLines, bool.FalseString).Equals(bool.TrueString); }
+            set { s_zIniManager.SetValue(IniSettings.PrintPageCutLines, value.ToString()); }
+        }
+
+        public static string PrintPageCutLinesColor
+        {
+            get { return s_zIniManager.GetValue(IniSettings.PrintPageCutLinesColor, ColorSerialization.GetElementColorString(Color.Black)); }
+            set { s_zIniManager.SetValue(IniSettings.PrintPageCutLinesColor, value); }
         }
 
         public static bool EnableGoogleCache
@@ -268,6 +281,12 @@ namespace CardMaker.Data
         {
             get { return s_zIniManager.GetValue(IniSettings.EnableTranslateOnDrag, bool.FalseString).Equals(bool.TrueString); }
             set { s_zIniManager.SetValue(IniSettings.EnableTranslateOnDrag, value.ToString()); }
+        }
+
+        public static Color GetPrintCutLinesColor()
+        {
+            var zColor = ColorSerialization.TranslateColorString(PrintPageCutLinesColor, 255, out var bSucceeded);
+            return bSucceeded ? zColor : Color.Black;
         }
     }
 }
