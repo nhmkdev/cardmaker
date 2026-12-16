@@ -213,7 +213,7 @@ namespace CardMaker.Card
             {
                 if (zLayout.exportLayoutBorderCrossSize == 0)
                 {
-                    DrawSolidBorder(zGraphics, nX, nY, nWidth, nHeight);
+                    DrawSolidBorder(zLayout, zGraphics, nX, nY, nWidth, nHeight);
                 }
                 else
                 {
@@ -222,15 +222,15 @@ namespace CardMaker.Card
             }
             else if(!bExport && zLayout.drawBorder)
             {
-                DrawSolidBorder(zGraphics, nX, nY, nWidth, nHeight);
+                DrawSolidBorder(zLayout, zGraphics, nX, nY, nWidth, nHeight);
             }
         }
 
-        private static void DrawSolidBorder(Graphics zGraphics, int nX, int nY, int nWidth, int nHeight)
+        private static void DrawSolidBorder(ProjectLayout zLayout, Graphics zGraphics, int nX, int nY, int nWidth, int nHeight)
         {
             var nLastHorizontalPixel = nWidth - 1;
             var nLastVerticalPixel = nHeight - 1;
-            zGraphics.DrawRectangle(Pens.Black, nX, nY, nLastHorizontalPixel, nLastVerticalPixel);
+            zGraphics.DrawRectangle(new Pen(zLayout.GetDrawBorderColor()), nX, nY, nLastHorizontalPixel, nLastVerticalPixel);
         }
 
         private static void DrawBorderEdges(Graphics zGraphics, int nX, int nY, int nWidth, int nHeight, int nBorderCrossSize)

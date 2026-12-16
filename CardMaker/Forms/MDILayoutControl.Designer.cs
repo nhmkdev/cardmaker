@@ -54,6 +54,7 @@ namespace CardMaker.Forms
         {
             this.components = new System.ComponentModel.Container();
             this.groupBoxCardSet = new System.Windows.Forms.GroupBox();
+            this.panelBorderColor = new System.Windows.Forms.Panel();
             this.btnMove = new System.Windows.Forms.Button();
             this.btnConfigureExport = new System.Windows.Forms.Button();
             this.btnConfigureSize = new System.Windows.Forms.Button();
@@ -70,6 +71,7 @@ namespace CardMaker.Forms
             this.pasteReferenceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.detachReferenceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pasteSettingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.duplicateToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.checkCardSetDrawBorder = new System.Windows.Forms.CheckBox();
             this.numericCardSetDPI = new System.Windows.Forms.NumericUpDown();
             this.label8 = new System.Windows.Forms.Label();
@@ -92,7 +94,6 @@ namespace CardMaker.Forms
             this.label2 = new System.Windows.Forms.Label();
             this.numericRowIndex = new System.Windows.Forms.NumericUpDown();
             this.label1 = new System.Windows.Forms.Label();
-            this.duplicateToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.groupBoxCardSet.SuspendLayout();
             this.contextMenuElements.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericCardSetDPI)).BeginInit();
@@ -106,6 +107,7 @@ namespace CardMaker.Forms
             // 
             // groupBoxCardSet
             // 
+            this.groupBoxCardSet.Controls.Add(this.panelBorderColor);
             this.groupBoxCardSet.Controls.Add(this.btnMove);
             this.groupBoxCardSet.Controls.Add(this.btnConfigureExport);
             this.groupBoxCardSet.Controls.Add(this.btnConfigureSize);
@@ -136,6 +138,14 @@ namespace CardMaker.Forms
             this.groupBoxCardSet.TabIndex = 12;
             this.groupBoxCardSet.TabStop = false;
             this.groupBoxCardSet.Text = "Card Layout";
+            // 
+            // panelBorderColor
+            // 
+            this.panelBorderColor.Location = new System.Drawing.Point(143, 67);
+            this.panelBorderColor.Name = "panelBorderColor";
+            this.panelBorderColor.Size = new System.Drawing.Size(16, 16);
+            this.panelBorderColor.TabIndex = 37;
+            this.panelBorderColor.Click += new System.EventHandler(this.panelBorderColor_Click);
             // 
             // btnMove
             // 
@@ -173,9 +183,9 @@ namespace CardMaker.Forms
             // checkLoadAllReferences
             // 
             this.checkLoadAllReferences.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.checkLoadAllReferences.Location = new System.Drawing.Point(169, 67);
+            this.checkLoadAllReferences.Location = new System.Drawing.Point(197, 67);
             this.checkLoadAllReferences.Name = "checkLoadAllReferences";
-            this.checkLoadAllReferences.Size = new System.Drawing.Size(138, 16);
+            this.checkLoadAllReferences.Size = new System.Drawing.Size(136, 16);
             this.checkLoadAllReferences.TabIndex = 33;
             this.checkLoadAllReferences.Text = "Load All References";
             this.checkLoadAllReferences.UseVisualStyleBackColor = true;
@@ -256,49 +266,56 @@ namespace CardMaker.Forms
             this.duplicateToolStripMenuItem});
             this.contextMenuElements.Name = "contextMenuElements";
             this.contextMenuElements.RenderMode = System.Windows.Forms.ToolStripRenderMode.System;
-            this.contextMenuElements.Size = new System.Drawing.Size(181, 158);
+            this.contextMenuElements.Size = new System.Drawing.Size(180, 136);
             this.contextMenuElements.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuElements_Opening);
             // 
             // copyToolStripMenuItem
             // 
             this.copyToolStripMenuItem.Name = "copyToolStripMenuItem";
-            this.copyToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.copyToolStripMenuItem.Size = new System.Drawing.Size(179, 22);
             this.copyToolStripMenuItem.Text = "Copy";
             this.copyToolStripMenuItem.Click += new System.EventHandler(this.copyToolStripMenuItem_Click);
             // 
             // pasteToolStripMenuItem
             // 
             this.pasteToolStripMenuItem.Name = "pasteToolStripMenuItem";
-            this.pasteToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.pasteToolStripMenuItem.Size = new System.Drawing.Size(179, 22);
             this.pasteToolStripMenuItem.Text = "Paste";
             this.pasteToolStripMenuItem.Click += new System.EventHandler(this.pasteToolStripMenuItem_Click);
             // 
             // pasteReferenceToolStripMenuItem
             // 
             this.pasteReferenceToolStripMenuItem.Name = "pasteReferenceToolStripMenuItem";
-            this.pasteReferenceToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.pasteReferenceToolStripMenuItem.Size = new System.Drawing.Size(179, 22);
             this.pasteReferenceToolStripMenuItem.Text = "Paste Reference(s)";
             this.pasteReferenceToolStripMenuItem.Click += new System.EventHandler(this.pasteReferenceToolStripMenuItem_Click);
             // 
             // detachReferenceToolStripMenuItem
             // 
             this.detachReferenceToolStripMenuItem.Name = "detachReferenceToolStripMenuItem";
-            this.detachReferenceToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.detachReferenceToolStripMenuItem.Size = new System.Drawing.Size(179, 22);
             this.detachReferenceToolStripMenuItem.Text = "Detach Reference(s)";
             this.detachReferenceToolStripMenuItem.Click += new System.EventHandler(this.detachReferenceToolStripMenuItem_Click);
             // 
             // pasteSettingsToolStripMenuItem
             // 
             this.pasteSettingsToolStripMenuItem.Name = "pasteSettingsToolStripMenuItem";
-            this.pasteSettingsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.pasteSettingsToolStripMenuItem.Size = new System.Drawing.Size(179, 22);
             this.pasteSettingsToolStripMenuItem.Text = "Paste Settings...";
             this.pasteSettingsToolStripMenuItem.Click += new System.EventHandler(this.pasteSettingsToolStripMenuItem_Click);
+            // 
+            // duplicateToolStripMenuItem
+            // 
+            this.duplicateToolStripMenuItem.Name = "duplicateToolStripMenuItem";
+            this.duplicateToolStripMenuItem.Size = new System.Drawing.Size(179, 22);
+            this.duplicateToolStripMenuItem.Text = "Duplicate...";
+            this.duplicateToolStripMenuItem.Click += new System.EventHandler(this.btnDuplicate_Click);
             // 
             // checkCardSetDrawBorder
             // 
             this.checkCardSetDrawBorder.Location = new System.Drawing.Point(9, 67);
             this.checkCardSetDrawBorder.Name = "checkCardSetDrawBorder";
-            this.checkCardSetDrawBorder.Size = new System.Drawing.Size(138, 16);
+            this.checkCardSetDrawBorder.Size = new System.Drawing.Size(128, 16);
             this.checkCardSetDrawBorder.TabIndex = 28;
             this.checkCardSetDrawBorder.Text = "Draw Border";
             this.checkCardSetDrawBorder.UseVisualStyleBackColor = true;
@@ -573,13 +590,6 @@ namespace CardMaker.Forms
             this.label1.Text = "Card:";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // duplicateToolStripMenuItem
-            // 
-            this.duplicateToolStripMenuItem.Name = "duplicateToolStripMenuItem";
-            this.duplicateToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.duplicateToolStripMenuItem.Text = "Duplicate...";
-            this.duplicateToolStripMenuItem.Click += new System.EventHandler(this.btnDuplicate_Click);
-            // 
             // MDILayoutControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -647,5 +657,6 @@ namespace CardMaker.Forms
         private System.Windows.Forms.Button btnConfigureExport;
         private System.Windows.Forms.Button btnMove;
         private System.Windows.Forms.ToolStripMenuItem duplicateToolStripMenuItem;
+        private System.Windows.Forms.Panel panelBorderColor;
     }
 }

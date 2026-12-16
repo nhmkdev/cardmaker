@@ -658,8 +658,19 @@ namespace CardMaker.Forms
             LayoutManager.ShowAdjustLayoutSettingsDialog(false, LayoutManager.Instance.ActiveLayout, this);
         }
 
-#endregion
-        
+        private void panelBorderColor_Click(object sender, EventArgs e)
+        {
+            var zRGB = new RGBColorSelectDialog(CardMakerSettings.IniManager);
+            zRGB.UpdateColorBox(panelBorderColor.BackColor);
+            if (DialogResult.OK == zRGB.ShowDialog())
+            {
+                LayoutManager.Instance.ActiveLayout.drawBorderColor = ColorSerialization.GetElementColorString(zRGB.Color);
+                LayoutManager.Instance.FireLayoutUpdatedEvent(true);
+            }
+        }
+
+        #endregion
+
         private ListViewItem CreateListViewItem(ProjectLayoutElement zElement)
         {
             var zLvi = new ListViewItem(new string[] { zElement.enabled.ToString(), GenerateListViewItemElementText(zElement), zElement.type })
@@ -966,6 +977,7 @@ namespace CardMaker.Forms
                 numericCardSetHeight.Value = zLayout.height;
                 numericCardSetDPI.Value = zLayout.dpi;
                 checkCardSetDrawBorder.Checked = zLayout.drawBorder;
+                panelBorderColor.BackColor = zLayout.GetDrawBorderColor();
                 checkLoadAllReferences.Checked = zLayout.combineReferences;
                 SetupCardIndices(LayoutManager.Instance.ActiveDeck.CardCount);
                 groupBoxCardCount.Enabled = true;
@@ -1036,6 +1048,7 @@ namespace CardMaker.Forms
                 numericCardSetDPI.Value = zLayout.dpi;
                 numericCardSetWidth.Value = zLayout.width;
                 numericCardSetHeight.Value = zLayout.height;
+                panelBorderColor.BackColor = zLayout.GetDrawBorderColor();
                 m_bFireLayoutChangeEvents = true;
             }
         }

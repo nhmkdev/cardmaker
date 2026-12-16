@@ -90,12 +90,22 @@ namespace CardMaker.XML
         [XmlAttribute]
         public bool drawBorder { get; set; }
 
+        [XmlAttribute]
+        public string drawBorderColor { get; set; }
+
         #endregion
 
         public Color GetExportBackgroundColor()
         {
             var zColor = ColorSerialization.TranslateColorString(exportBackgroundColor, 255, out var bSucceeded);
             return bSucceeded ? zColor : Color.White;
+        }
+
+        public Color GetDrawBorderColor()
+        {
+            var zColor = ColorSerialization.TranslateColorString(drawBorderColor, 255, out var bSucceeded);
+            return bSucceeded ? zColor : Color.Black;
+
         }
 
         public Rectangle getExportCropDefinition()
@@ -161,6 +171,7 @@ namespace CardMaker.XML
             defaultCount = zLayout.defaultCount;
             dpi = zLayout.dpi;
             drawBorder = zLayout.drawBorder;
+            drawBorderColor = zLayout.drawBorderColor;
             buffer = zLayout.buffer;
             zoom = zLayout.zoom;
             exportCropDefinition = zLayout.exportCropDefinition;

@@ -54,6 +54,7 @@ namespace CardMaker.Forms
         {
             this.components = new System.ComponentModel.Container();
             this.groupBoxElement = new System.Windows.Forms.GroupBox();
+            this.btnExtenedElementFunctions = new System.Windows.Forms.Button();
             this.comboElementMirror = new System.Windows.Forms.ComboBox();
             this.label17 = new System.Windows.Forms.Label();
             this.groupBackgroundColor = new System.Windows.Forms.GroupBox();
@@ -61,6 +62,34 @@ namespace CardMaker.Forms
             this.panelBackgroundColor = new System.Windows.Forms.Panel();
             this.btnElementBackgroundColor = new System.Windows.Forms.Button();
             this.btnAssist = new System.Windows.Forms.Button();
+            this.groupBoxOutline = new System.Windows.Forms.GroupBox();
+            this.panelOutlineColor = new System.Windows.Forms.Panel();
+            this.label11 = new System.Windows.Forms.Label();
+            this.numericElementOutLineThickness = new System.Windows.Forms.NumericUpDown();
+            this.btnElementOutlineColor = new System.Windows.Forms.Button();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label14 = new System.Windows.Forms.Label();
+            this.numericElementOpacity = new System.Windows.Forms.NumericUpDown();
+            this.label7 = new System.Windows.Forms.Label();
+            this.numericElementRotation = new System.Windows.Forms.NumericUpDown();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.groupBoxElementBorder = new System.Windows.Forms.GroupBox();
+            this.panelBorderColor = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.numericElementBorderThickness = new System.Windows.Forms.NumericUpDown();
+            this.btnElementBorderColor = new System.Windows.Forms.Button();
+            this.numericElementH = new System.Windows.Forms.NumericUpDown();
+            this.numericElementW = new System.Windows.Forms.NumericUpDown();
+            this.numericElementY = new System.Windows.Forms.NumericUpDown();
+            this.numericElementX = new System.Windows.Forms.NumericUpDown();
+            this.btnElementBrowseImage = new System.Windows.Forms.Button();
+            this.txtElementVariable = new System.Windows.Forms.TextBox();
+            this.comboElementType = new System.Windows.Forms.ComboBox();
+            this.listViewElementColumns = new System.Windows.Forms.ListView();
             this.tabControl = new System.Windows.Forms.TabControl();
             this.tabPageFont = new System.Windows.Forms.TabPage();
             this.checkJustifiedText = new System.Windows.Forms.CheckBox();
@@ -103,46 +132,10 @@ namespace CardMaker.Forms
             this.comboGraphicHorizontalAlign = new System.Windows.Forms.ComboBox();
             this.comboGraphicVerticalAlign = new System.Windows.Forms.ComboBox();
             this.checkLockAspect = new System.Windows.Forms.CheckBox();
-            this.groupBoxOutline = new System.Windows.Forms.GroupBox();
-            this.panelOutlineColor = new System.Windows.Forms.Panel();
-            this.label11 = new System.Windows.Forms.Label();
-            this.numericElementOutLineThickness = new System.Windows.Forms.NumericUpDown();
-            this.btnElementOutlineColor = new System.Windows.Forms.Button();
-            this.listViewElementColumns = new System.Windows.Forms.ListView();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label14 = new System.Windows.Forms.Label();
-            this.numericElementOpacity = new System.Windows.Forms.NumericUpDown();
-            this.label7 = new System.Windows.Forms.Label();
-            this.numericElementRotation = new System.Windows.Forms.NumericUpDown();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.groupBoxElementBorder = new System.Windows.Forms.GroupBox();
-            this.panelBorderColor = new System.Windows.Forms.Panel();
-            this.label1 = new System.Windows.Forms.Label();
-            this.numericElementBorderThickness = new System.Windows.Forms.NumericUpDown();
-            this.btnElementBorderColor = new System.Windows.Forms.Button();
-            this.numericElementH = new System.Windows.Forms.NumericUpDown();
-            this.numericElementW = new System.Windows.Forms.NumericUpDown();
-            this.numericElementY = new System.Windows.Forms.NumericUpDown();
-            this.numericElementX = new System.Windows.Forms.NumericUpDown();
-            this.btnElementBrowseImage = new System.Windows.Forms.Button();
-            this.txtElementVariable = new System.Windows.Forms.TextBox();
-            this.comboElementType = new System.Windows.Forms.ComboBox();
             this.contextMenuReferenceStrip = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.contextMenuStripAssist = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.btnExtenedElementFunctions = new System.Windows.Forms.Button();
             this.groupBoxElement.SuspendLayout();
             this.groupBackgroundColor.SuspendLayout();
-            this.tabControl.SuspendLayout();
-            this.tabPageFont.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericWordSpace)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numericLineSpace)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numericFontSize)).BeginInit();
-            this.tabPageShape.SuspendLayout();
-            this.tabPageGraphic.SuspendLayout();
             this.groupBoxOutline.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementOutLineThickness)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementOpacity)).BeginInit();
@@ -153,6 +146,13 @@ namespace CardMaker.Forms
             ((System.ComponentModel.ISupportInitialize)(this.numericElementW)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementY)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementX)).BeginInit();
+            this.tabControl.SuspendLayout();
+            this.tabPageFont.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.numericWordSpace)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numericLineSpace)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numericFontSize)).BeginInit();
+            this.tabPageShape.SuspendLayout();
+            this.tabPageGraphic.SuspendLayout();
             this.SuspendLayout();
             // 
             // groupBoxElement
@@ -190,6 +190,17 @@ namespace CardMaker.Forms
             this.groupBoxElement.TabIndex = 11;
             this.groupBoxElement.TabStop = false;
             this.groupBoxElement.Text = "Element";
+            // 
+            // btnExtenedElementFunctions
+            // 
+            this.btnExtenedElementFunctions.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnExtenedElementFunctions.Location = new System.Drawing.Point(717, 264);
+            this.btnExtenedElementFunctions.Name = "btnExtenedElementFunctions";
+            this.btnExtenedElementFunctions.Size = new System.Drawing.Size(25, 20);
+            this.btnExtenedElementFunctions.TabIndex = 53;
+            this.btnExtenedElementFunctions.Text = ">>";
+            this.btnExtenedElementFunctions.UseVisualStyleBackColor = true;
+            this.btnExtenedElementFunctions.Click += new System.EventHandler(this.btnExtenedElementFunctions_Click);
             // 
             // comboElementMirror
             // 
@@ -259,6 +270,359 @@ namespace CardMaker.Forms
             this.btnAssist.Text = "+";
             this.btnAssist.UseVisualStyleBackColor = true;
             this.btnAssist.Click += new System.EventHandler(this.btnAssist_Click);
+            // 
+            // groupBoxOutline
+            // 
+            this.groupBoxOutline.Controls.Add(this.panelOutlineColor);
+            this.groupBoxOutline.Controls.Add(this.label11);
+            this.groupBoxOutline.Controls.Add(this.numericElementOutLineThickness);
+            this.groupBoxOutline.Controls.Add(this.btnElementOutlineColor);
+            this.groupBoxOutline.Location = new System.Drawing.Point(596, 19);
+            this.groupBoxOutline.Name = "groupBoxOutline";
+            this.groupBoxOutline.Size = new System.Drawing.Size(146, 74);
+            this.groupBoxOutline.TabIndex = 44;
+            this.groupBoxOutline.TabStop = false;
+            this.groupBoxOutline.Text = "Outline";
+            // 
+            // panelOutlineColor
+            // 
+            this.panelOutlineColor.Location = new System.Drawing.Point(80, 18);
+            this.panelOutlineColor.Name = "panelOutlineColor";
+            this.panelOutlineColor.Size = new System.Drawing.Size(53, 20);
+            this.panelOutlineColor.TabIndex = 43;
+            // 
+            // label11
+            // 
+            this.label11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.label11.Location = new System.Drawing.Point(6, 46);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(68, 20);
+            this.label11.TabIndex = 22;
+            this.label11.Text = "Thickness:";
+            this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // numericElementOutLineThickness
+            // 
+            this.numericElementOutLineThickness.Location = new System.Drawing.Point(80, 46);
+            this.numericElementOutLineThickness.Maximum = new decimal(new int[] {
+            1000,
+            0,
+            0,
+            0});
+            this.numericElementOutLineThickness.Name = "numericElementOutLineThickness";
+            this.numericElementOutLineThickness.Size = new System.Drawing.Size(53, 20);
+            this.numericElementOutLineThickness.TabIndex = 21;
+            this.numericElementOutLineThickness.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // btnElementOutlineColor
+            // 
+            this.btnElementOutlineColor.Location = new System.Drawing.Point(9, 18);
+            this.btnElementOutlineColor.Name = "btnElementOutlineColor";
+            this.btnElementOutlineColor.Size = new System.Drawing.Size(65, 20);
+            this.btnElementOutlineColor.TabIndex = 20;
+            this.btnElementOutlineColor.Text = "Color";
+            this.btnElementOutlineColor.UseVisualStyleBackColor = true;
+            this.btnElementOutlineColor.Click += new System.EventHandler(this.btnColor_Click);
+            // 
+            // label8
+            // 
+            this.label8.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.label8.Location = new System.Drawing.Point(6, 264);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(61, 61);
+            this.label8.TabIndex = 34;
+            this.label8.Text = "Definition:";
+            this.label8.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            // 
+            // label14
+            // 
+            this.label14.Location = new System.Drawing.Point(228, 49);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(52, 20);
+            this.label14.TabIndex = 33;
+            this.label14.Text = "Opacity:";
+            this.label14.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // numericElementOpacity
+            // 
+            this.numericElementOpacity.Location = new System.Drawing.Point(286, 49);
+            this.numericElementOpacity.Maximum = new decimal(new int[] {
+            255,
+            0,
+            0,
+            0});
+            this.numericElementOpacity.Name = "numericElementOpacity";
+            this.numericElementOpacity.Size = new System.Drawing.Size(56, 20);
+            this.numericElementOpacity.TabIndex = 32;
+            this.numericElementOpacity.Value = new decimal(new int[] {
+            255,
+            0,
+            0,
+            0});
+            this.numericElementOpacity.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // label7
+            // 
+            this.label7.Location = new System.Drawing.Point(228, 73);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(52, 20);
+            this.label7.TabIndex = 31;
+            this.label7.Text = "Rotation:";
+            this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // numericElementRotation
+            // 
+            this.numericElementRotation.Location = new System.Drawing.Point(286, 73);
+            this.numericElementRotation.Maximum = new decimal(new int[] {
+            359,
+            0,
+            0,
+            0});
+            this.numericElementRotation.Minimum = new decimal(new int[] {
+            359,
+            0,
+            0,
+            -2147483648});
+            this.numericElementRotation.Name = "numericElementRotation";
+            this.numericElementRotation.Size = new System.Drawing.Size(56, 20);
+            this.numericElementRotation.TabIndex = 30;
+            this.numericElementRotation.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // label6
+            // 
+            this.label6.Location = new System.Drawing.Point(117, 73);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(43, 20);
+            this.label6.TabIndex = 29;
+            this.label6.Text = "Height:";
+            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label5
+            // 
+            this.label5.Location = new System.Drawing.Point(6, 49);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(43, 20);
+            this.label5.TabIndex = 28;
+            this.label5.Text = "X:";
+            this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label4
+            // 
+            this.label4.Location = new System.Drawing.Point(117, 49);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(43, 20);
+            this.label4.TabIndex = 27;
+            this.label4.Text = "Y:";
+            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label3
+            // 
+            this.label3.Location = new System.Drawing.Point(6, 73);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(43, 20);
+            this.label3.TabIndex = 26;
+            this.label3.Text = "Width:";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label2
+            // 
+            this.label2.Location = new System.Drawing.Point(6, 18);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(43, 21);
+            this.label2.TabIndex = 23;
+            this.label2.Text = "Type:";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // groupBoxElementBorder
+            // 
+            this.groupBoxElementBorder.Controls.Add(this.panelBorderColor);
+            this.groupBoxElementBorder.Controls.Add(this.label1);
+            this.groupBoxElementBorder.Controls.Add(this.numericElementBorderThickness);
+            this.groupBoxElementBorder.Controls.Add(this.btnElementBorderColor);
+            this.groupBoxElementBorder.Location = new System.Drawing.Point(444, 19);
+            this.groupBoxElementBorder.Name = "groupBoxElementBorder";
+            this.groupBoxElementBorder.Size = new System.Drawing.Size(146, 74);
+            this.groupBoxElementBorder.TabIndex = 24;
+            this.groupBoxElementBorder.TabStop = false;
+            this.groupBoxElementBorder.Text = "Border";
+            // 
+            // panelBorderColor
+            // 
+            this.panelBorderColor.Location = new System.Drawing.Point(80, 18);
+            this.panelBorderColor.Name = "panelBorderColor";
+            this.panelBorderColor.Size = new System.Drawing.Size(53, 20);
+            this.panelBorderColor.TabIndex = 43;
+            // 
+            // label1
+            // 
+            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.label1.Location = new System.Drawing.Point(6, 46);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(68, 20);
+            this.label1.TabIndex = 22;
+            this.label1.Text = "Thickness:";
+            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // numericElementBorderThickness
+            // 
+            this.numericElementBorderThickness.Location = new System.Drawing.Point(80, 46);
+            this.numericElementBorderThickness.Maximum = new decimal(new int[] {
+            1000,
+            0,
+            0,
+            0});
+            this.numericElementBorderThickness.Name = "numericElementBorderThickness";
+            this.numericElementBorderThickness.Size = new System.Drawing.Size(53, 20);
+            this.numericElementBorderThickness.TabIndex = 21;
+            this.numericElementBorderThickness.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // btnElementBorderColor
+            // 
+            this.btnElementBorderColor.Location = new System.Drawing.Point(9, 18);
+            this.btnElementBorderColor.Name = "btnElementBorderColor";
+            this.btnElementBorderColor.Size = new System.Drawing.Size(65, 20);
+            this.btnElementBorderColor.TabIndex = 20;
+            this.btnElementBorderColor.Text = "Color";
+            this.btnElementBorderColor.UseVisualStyleBackColor = true;
+            this.btnElementBorderColor.Click += new System.EventHandler(this.btnColor_Click);
+            // 
+            // numericElementH
+            // 
+            this.numericElementH.Location = new System.Drawing.Point(166, 73);
+            this.numericElementH.Maximum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            0});
+            this.numericElementH.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.numericElementH.Name = "numericElementH";
+            this.numericElementH.Size = new System.Drawing.Size(56, 20);
+            this.numericElementH.TabIndex = 17;
+            this.numericElementH.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.numericElementH.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // numericElementW
+            // 
+            this.numericElementW.Location = new System.Drawing.Point(55, 73);
+            this.numericElementW.Maximum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            0});
+            this.numericElementW.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.numericElementW.Name = "numericElementW";
+            this.numericElementW.Size = new System.Drawing.Size(56, 20);
+            this.numericElementW.TabIndex = 16;
+            this.numericElementW.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.numericElementW.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // numericElementY
+            // 
+            this.numericElementY.Location = new System.Drawing.Point(166, 49);
+            this.numericElementY.Maximum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            0});
+            this.numericElementY.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
+            this.numericElementY.Name = "numericElementY";
+            this.numericElementY.Size = new System.Drawing.Size(56, 20);
+            this.numericElementY.TabIndex = 15;
+            this.numericElementY.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // numericElementX
+            // 
+            this.numericElementX.Location = new System.Drawing.Point(55, 49);
+            this.numericElementX.Maximum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            0});
+            this.numericElementX.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
+            this.numericElementX.Name = "numericElementX";
+            this.numericElementX.Size = new System.Drawing.Size(56, 20);
+            this.numericElementX.TabIndex = 14;
+            this.numericElementX.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
+            // 
+            // btnElementBrowseImage
+            // 
+            this.btnElementBrowseImage.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnElementBrowseImage.Location = new System.Drawing.Point(717, 306);
+            this.btnElementBrowseImage.Name = "btnElementBrowseImage";
+            this.btnElementBrowseImage.Size = new System.Drawing.Size(25, 20);
+            this.btnElementBrowseImage.TabIndex = 12;
+            this.btnElementBrowseImage.Text = "...";
+            this.btnElementBrowseImage.UseVisualStyleBackColor = true;
+            this.btnElementBrowseImage.Click += new System.EventHandler(this.btnElementBrowseImage_Click);
+            // 
+            // txtElementVariable
+            // 
+            this.txtElementVariable.AcceptsReturn = true;
+            this.txtElementVariable.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtElementVariable.Font = new System.Drawing.Font("Lucida Console", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtElementVariable.HideSelection = false;
+            this.txtElementVariable.Location = new System.Drawing.Point(73, 264);
+            this.txtElementVariable.Multiline = true;
+            this.txtElementVariable.Name = "txtElementVariable";
+            this.txtElementVariable.ScrollBars = System.Windows.Forms.ScrollBars.Both;
+            this.txtElementVariable.Size = new System.Drawing.Size(638, 63);
+            this.txtElementVariable.TabIndex = 1;
+            this.txtElementVariable.WordWrap = false;
+            this.txtElementVariable.TextChanged += new System.EventHandler(this.HandleElementValueChange);
+            this.txtElementVariable.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtElementVariable_KeyDown);
+            // 
+            // comboElementType
+            // 
+            this.comboElementType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.comboElementType.FormattingEnabled = true;
+            this.comboElementType.Location = new System.Drawing.Point(55, 19);
+            this.comboElementType.Name = "comboElementType";
+            this.comboElementType.Size = new System.Drawing.Size(105, 21);
+            this.comboElementType.TabIndex = 0;
+            this.comboElementType.SelectedIndexChanged += new System.EventHandler(this.comboElementType_SelectedIndexChanged);
+            // 
+            // listViewElementColumns
+            // 
+            this.listViewElementColumns.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.listViewElementColumns.FullRowSelect = true;
+            this.listViewElementColumns.GridLines = true;
+            this.listViewElementColumns.HideSelection = false;
+            this.listViewElementColumns.Location = new System.Drawing.Point(12, 189);
+            this.listViewElementColumns.MultiSelect = false;
+            this.listViewElementColumns.Name = "listViewElementColumns";
+            this.listViewElementColumns.Size = new System.Drawing.Size(730, 69);
+            this.listViewElementColumns.TabIndex = 35;
+            this.listViewElementColumns.UseCompatibleStateImageBehavior = false;
+            this.listViewElementColumns.View = System.Windows.Forms.View.Details;
+            this.listViewElementColumns.MouseClick += new System.Windows.Forms.MouseEventHandler(this.listViewElementColumns_MouseClick);
             // 
             // tabControl
             // 
@@ -755,359 +1119,6 @@ namespace CardMaker.Forms
             this.checkLockAspect.UseVisualStyleBackColor = true;
             this.checkLockAspect.CheckedChanged += new System.EventHandler(this.HandleElementValueChange);
             // 
-            // groupBoxOutline
-            // 
-            this.groupBoxOutline.Controls.Add(this.panelOutlineColor);
-            this.groupBoxOutline.Controls.Add(this.label11);
-            this.groupBoxOutline.Controls.Add(this.numericElementOutLineThickness);
-            this.groupBoxOutline.Controls.Add(this.btnElementOutlineColor);
-            this.groupBoxOutline.Location = new System.Drawing.Point(596, 19);
-            this.groupBoxOutline.Name = "groupBoxOutline";
-            this.groupBoxOutline.Size = new System.Drawing.Size(146, 74);
-            this.groupBoxOutline.TabIndex = 44;
-            this.groupBoxOutline.TabStop = false;
-            this.groupBoxOutline.Text = "Outline";
-            // 
-            // panelOutlineColor
-            // 
-            this.panelOutlineColor.Location = new System.Drawing.Point(80, 18);
-            this.panelOutlineColor.Name = "panelOutlineColor";
-            this.panelOutlineColor.Size = new System.Drawing.Size(53, 20);
-            this.panelOutlineColor.TabIndex = 43;
-            // 
-            // label11
-            // 
-            this.label11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.label11.Location = new System.Drawing.Point(6, 46);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(68, 20);
-            this.label11.TabIndex = 22;
-            this.label11.Text = "Thickness:";
-            this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // numericElementOutLineThickness
-            // 
-            this.numericElementOutLineThickness.Location = new System.Drawing.Point(80, 46);
-            this.numericElementOutLineThickness.Maximum = new decimal(new int[] {
-            1000,
-            0,
-            0,
-            0});
-            this.numericElementOutLineThickness.Name = "numericElementOutLineThickness";
-            this.numericElementOutLineThickness.Size = new System.Drawing.Size(53, 20);
-            this.numericElementOutLineThickness.TabIndex = 21;
-            this.numericElementOutLineThickness.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // btnElementOutlineColor
-            // 
-            this.btnElementOutlineColor.Location = new System.Drawing.Point(9, 18);
-            this.btnElementOutlineColor.Name = "btnElementOutlineColor";
-            this.btnElementOutlineColor.Size = new System.Drawing.Size(65, 20);
-            this.btnElementOutlineColor.TabIndex = 20;
-            this.btnElementOutlineColor.Text = "Color";
-            this.btnElementOutlineColor.UseVisualStyleBackColor = true;
-            this.btnElementOutlineColor.Click += new System.EventHandler(this.btnColor_Click);
-            // 
-            // listViewElementColumns
-            // 
-            this.listViewElementColumns.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.listViewElementColumns.FullRowSelect = true;
-            this.listViewElementColumns.GridLines = true;
-            this.listViewElementColumns.HideSelection = false;
-            this.listViewElementColumns.Location = new System.Drawing.Point(12, 189);
-            this.listViewElementColumns.MultiSelect = false;
-            this.listViewElementColumns.Name = "listViewElementColumns";
-            this.listViewElementColumns.Size = new System.Drawing.Size(730, 69);
-            this.listViewElementColumns.TabIndex = 35;
-            this.listViewElementColumns.UseCompatibleStateImageBehavior = false;
-            this.listViewElementColumns.View = System.Windows.Forms.View.Details;
-            this.listViewElementColumns.MouseClick += new System.Windows.Forms.MouseEventHandler(this.listViewElementColumns_MouseClick);
-            // 
-            // label8
-            // 
-            this.label8.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
-            this.label8.Location = new System.Drawing.Point(6, 264);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(61, 61);
-            this.label8.TabIndex = 34;
-            this.label8.Text = "Definition:";
-            this.label8.TextAlign = System.Drawing.ContentAlignment.TopRight;
-            // 
-            // label14
-            // 
-            this.label14.Location = new System.Drawing.Point(228, 49);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(52, 20);
-            this.label14.TabIndex = 33;
-            this.label14.Text = "Opacity:";
-            this.label14.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // numericElementOpacity
-            // 
-            this.numericElementOpacity.Location = new System.Drawing.Point(286, 49);
-            this.numericElementOpacity.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.numericElementOpacity.Name = "numericElementOpacity";
-            this.numericElementOpacity.Size = new System.Drawing.Size(56, 20);
-            this.numericElementOpacity.TabIndex = 32;
-            this.numericElementOpacity.Value = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.numericElementOpacity.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // label7
-            // 
-            this.label7.Location = new System.Drawing.Point(228, 73);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(52, 20);
-            this.label7.TabIndex = 31;
-            this.label7.Text = "Rotation:";
-            this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // numericElementRotation
-            // 
-            this.numericElementRotation.Location = new System.Drawing.Point(286, 73);
-            this.numericElementRotation.Maximum = new decimal(new int[] {
-            359,
-            0,
-            0,
-            0});
-            this.numericElementRotation.Minimum = new decimal(new int[] {
-            359,
-            0,
-            0,
-            -2147483648});
-            this.numericElementRotation.Name = "numericElementRotation";
-            this.numericElementRotation.Size = new System.Drawing.Size(56, 20);
-            this.numericElementRotation.TabIndex = 30;
-            this.numericElementRotation.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // label6
-            // 
-            this.label6.Location = new System.Drawing.Point(117, 73);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(43, 20);
-            this.label6.TabIndex = 29;
-            this.label6.Text = "Height:";
-            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label5
-            // 
-            this.label5.Location = new System.Drawing.Point(6, 49);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(43, 20);
-            this.label5.TabIndex = 28;
-            this.label5.Text = "X:";
-            this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label4
-            // 
-            this.label4.Location = new System.Drawing.Point(117, 49);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(43, 20);
-            this.label4.TabIndex = 27;
-            this.label4.Text = "Y:";
-            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label3
-            // 
-            this.label3.Location = new System.Drawing.Point(6, 73);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(43, 20);
-            this.label3.TabIndex = 26;
-            this.label3.Text = "Width:";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label2
-            // 
-            this.label2.Location = new System.Drawing.Point(6, 18);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(43, 21);
-            this.label2.TabIndex = 23;
-            this.label2.Text = "Type:";
-            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // groupBoxElementBorder
-            // 
-            this.groupBoxElementBorder.Controls.Add(this.panelBorderColor);
-            this.groupBoxElementBorder.Controls.Add(this.label1);
-            this.groupBoxElementBorder.Controls.Add(this.numericElementBorderThickness);
-            this.groupBoxElementBorder.Controls.Add(this.btnElementBorderColor);
-            this.groupBoxElementBorder.Location = new System.Drawing.Point(444, 19);
-            this.groupBoxElementBorder.Name = "groupBoxElementBorder";
-            this.groupBoxElementBorder.Size = new System.Drawing.Size(146, 74);
-            this.groupBoxElementBorder.TabIndex = 24;
-            this.groupBoxElementBorder.TabStop = false;
-            this.groupBoxElementBorder.Text = "Border";
-            // 
-            // panelBorderColor
-            // 
-            this.panelBorderColor.Location = new System.Drawing.Point(80, 18);
-            this.panelBorderColor.Name = "panelBorderColor";
-            this.panelBorderColor.Size = new System.Drawing.Size(53, 20);
-            this.panelBorderColor.TabIndex = 43;
-            // 
-            // label1
-            // 
-            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.label1.Location = new System.Drawing.Point(6, 46);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(68, 20);
-            this.label1.TabIndex = 22;
-            this.label1.Text = "Thickness:";
-            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // numericElementBorderThickness
-            // 
-            this.numericElementBorderThickness.Location = new System.Drawing.Point(80, 46);
-            this.numericElementBorderThickness.Maximum = new decimal(new int[] {
-            1000,
-            0,
-            0,
-            0});
-            this.numericElementBorderThickness.Name = "numericElementBorderThickness";
-            this.numericElementBorderThickness.Size = new System.Drawing.Size(53, 20);
-            this.numericElementBorderThickness.TabIndex = 21;
-            this.numericElementBorderThickness.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // btnElementBorderColor
-            // 
-            this.btnElementBorderColor.Location = new System.Drawing.Point(9, 18);
-            this.btnElementBorderColor.Name = "btnElementBorderColor";
-            this.btnElementBorderColor.Size = new System.Drawing.Size(65, 20);
-            this.btnElementBorderColor.TabIndex = 20;
-            this.btnElementBorderColor.Text = "Color";
-            this.btnElementBorderColor.UseVisualStyleBackColor = true;
-            this.btnElementBorderColor.Click += new System.EventHandler(this.btnColor_Click);
-            // 
-            // numericElementH
-            // 
-            this.numericElementH.Location = new System.Drawing.Point(166, 73);
-            this.numericElementH.Maximum = new decimal(new int[] {
-            65536,
-            0,
-            0,
-            0});
-            this.numericElementH.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.numericElementH.Name = "numericElementH";
-            this.numericElementH.Size = new System.Drawing.Size(56, 20);
-            this.numericElementH.TabIndex = 17;
-            this.numericElementH.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.numericElementH.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // numericElementW
-            // 
-            this.numericElementW.Location = new System.Drawing.Point(55, 73);
-            this.numericElementW.Maximum = new decimal(new int[] {
-            65536,
-            0,
-            0,
-            0});
-            this.numericElementW.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.numericElementW.Name = "numericElementW";
-            this.numericElementW.Size = new System.Drawing.Size(56, 20);
-            this.numericElementW.TabIndex = 16;
-            this.numericElementW.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.numericElementW.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // numericElementY
-            // 
-            this.numericElementY.Location = new System.Drawing.Point(166, 49);
-            this.numericElementY.Maximum = new decimal(new int[] {
-            65536,
-            0,
-            0,
-            0});
-            this.numericElementY.Minimum = new decimal(new int[] {
-            65536,
-            0,
-            0,
-            -2147483648});
-            this.numericElementY.Name = "numericElementY";
-            this.numericElementY.Size = new System.Drawing.Size(56, 20);
-            this.numericElementY.TabIndex = 15;
-            this.numericElementY.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // numericElementX
-            // 
-            this.numericElementX.Location = new System.Drawing.Point(55, 49);
-            this.numericElementX.Maximum = new decimal(new int[] {
-            65536,
-            0,
-            0,
-            0});
-            this.numericElementX.Minimum = new decimal(new int[] {
-            65536,
-            0,
-            0,
-            -2147483648});
-            this.numericElementX.Name = "numericElementX";
-            this.numericElementX.Size = new System.Drawing.Size(56, 20);
-            this.numericElementX.TabIndex = 14;
-            this.numericElementX.ValueChanged += new System.EventHandler(this.HandleElementValueChange);
-            // 
-            // btnElementBrowseImage
-            // 
-            this.btnElementBrowseImage.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnElementBrowseImage.Location = new System.Drawing.Point(717, 306);
-            this.btnElementBrowseImage.Name = "btnElementBrowseImage";
-            this.btnElementBrowseImage.Size = new System.Drawing.Size(25, 20);
-            this.btnElementBrowseImage.TabIndex = 12;
-            this.btnElementBrowseImage.Text = "...";
-            this.btnElementBrowseImage.UseVisualStyleBackColor = true;
-            this.btnElementBrowseImage.Click += new System.EventHandler(this.btnElementBrowseImage_Click);
-            // 
-            // txtElementVariable
-            // 
-            this.txtElementVariable.AcceptsReturn = true;
-            this.txtElementVariable.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtElementVariable.Font = new System.Drawing.Font("Lucida Console", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtElementVariable.HideSelection = false;
-            this.txtElementVariable.Location = new System.Drawing.Point(73, 264);
-            this.txtElementVariable.Multiline = true;
-            this.txtElementVariable.Name = "txtElementVariable";
-            this.txtElementVariable.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.txtElementVariable.Size = new System.Drawing.Size(638, 63);
-            this.txtElementVariable.TabIndex = 1;
-            this.txtElementVariable.WordWrap = false;
-            this.txtElementVariable.TextChanged += new System.EventHandler(this.HandleElementValueChange);
-            this.txtElementVariable.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtElementVariable_KeyDown);
-            // 
-            // comboElementType
-            // 
-            this.comboElementType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.comboElementType.FormattingEnabled = true;
-            this.comboElementType.Location = new System.Drawing.Point(55, 19);
-            this.comboElementType.Name = "comboElementType";
-            this.comboElementType.Size = new System.Drawing.Size(105, 21);
-            this.comboElementType.TabIndex = 0;
-            this.comboElementType.SelectedIndexChanged += new System.EventHandler(this.comboElementType_SelectedIndexChanged);
-            // 
             // contextMenuReferenceStrip
             // 
             this.contextMenuReferenceStrip.Name = "contextMenuReferenceStrip";
@@ -1119,17 +1130,6 @@ namespace CardMaker.Forms
             this.contextMenuStripAssist.Name = "contextMenuStripAssist";
             this.contextMenuStripAssist.RenderMode = System.Windows.Forms.ToolStripRenderMode.System;
             this.contextMenuStripAssist.Size = new System.Drawing.Size(61, 4);
-            // 
-            // btnExtenedElementFunctions
-            // 
-            this.btnExtenedElementFunctions.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnExtenedElementFunctions.Location = new System.Drawing.Point(717, 264);
-            this.btnExtenedElementFunctions.Name = "btnExtenedElementFunctions";
-            this.btnExtenedElementFunctions.Size = new System.Drawing.Size(25, 20);
-            this.btnExtenedElementFunctions.TabIndex = 53;
-            this.btnExtenedElementFunctions.Text = ">>";
-            this.btnExtenedElementFunctions.UseVisualStyleBackColor = true;
-            this.btnExtenedElementFunctions.Click += new System.EventHandler(this.btnExtenedElementFunctions_Click);
             // 
             // MDIElementControl
             // 
@@ -1145,14 +1145,6 @@ namespace CardMaker.Forms
             this.groupBoxElement.ResumeLayout(false);
             this.groupBoxElement.PerformLayout();
             this.groupBackgroundColor.ResumeLayout(false);
-            this.tabControl.ResumeLayout(false);
-            this.tabPageFont.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.numericWordSpace)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numericLineSpace)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.numericFontSize)).EndInit();
-            this.tabPageShape.ResumeLayout(false);
-            this.tabPageGraphic.ResumeLayout(false);
-            this.tabPageGraphic.PerformLayout();
             this.groupBoxOutline.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.numericElementOutLineThickness)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementOpacity)).EndInit();
@@ -1163,6 +1155,14 @@ namespace CardMaker.Forms
             ((System.ComponentModel.ISupportInitialize)(this.numericElementW)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementY)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.numericElementX)).EndInit();
+            this.tabControl.ResumeLayout(false);
+            this.tabPageFont.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.numericWordSpace)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numericLineSpace)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numericFontSize)).EndInit();
+            this.tabPageShape.ResumeLayout(false);
+            this.tabPageGraphic.ResumeLayout(false);
+            this.tabPageGraphic.PerformLayout();
             this.ResumeLayout(false);
 
         }
