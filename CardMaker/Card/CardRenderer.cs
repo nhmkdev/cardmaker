@@ -331,13 +331,13 @@ namespace CardMaker.Card
                 if (bSelected && CardMakerInstance.DrawSelectedElementGuides)
                 {
                     zGraphics.DrawLine(s_zPenDebugGuides, new PointF(0, zElement.y),
-                        new PointF(zGraphics.ClipBounds.Width, zElement.y));
+                        new PointF(zGraphics.VisibleClipBounds.Width, zElement.y));
                     zGraphics.DrawLine(s_zPenDebugGuides, new PointF(0, zElement.y + zElement.height - 1),
-                        new PointF(zGraphics.ClipBounds.Width, zElement.y + zElement.height));
+                        new PointF(zGraphics.VisibleClipBounds.Width, zElement.y + zElement.height));
                     zGraphics.DrawLine(s_zPenDebugGuides, new PointF(zElement.x, 0),
-                        new PointF(zElement.x, zGraphics.ClipBounds.Height));
+                        new PointF(zElement.x, zGraphics.VisibleClipBounds.Height));
                     zGraphics.DrawLine(s_zPenDebugGuides, new PointF(zElement.x + zElement.width - 1, 0),
-                        new PointF(zElement.x + zElement.width, zGraphics.ClipBounds.Height));
+                        new PointF(zElement.x + zElement.width, zGraphics.VisibleClipBounds.Height));
                 }
             }
 
